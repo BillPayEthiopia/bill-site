@@ -1,7 +1,5 @@
 export const contactInfo = {
   email: "info@takbgroup.com",
-  phone: { label: "+251 115 58 38 97", href: "tel:+251115583897" },
-  whatsapp: { label: "+251 911 26 44 41", href: "https://wa.me/251911264441" },
   address: ["Sur Construction Tower, 3rd floor", "Bole Road, Addis Ababa"],
   mapUrl: "https://www.google.com/maps/search/?api=1&query=Sur+Construction+Tower+Bole+Road+Addis+Ababa",
   hours: ["Mon–Fri 8:30–17:30", "Sat 8:30–12:30"],
