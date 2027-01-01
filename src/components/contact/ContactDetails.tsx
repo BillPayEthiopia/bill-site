@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ArrowUpRight, Clock, Mail, MapPin, MessageCircle, Phone, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Clock, Mail, MapPin, type LucideIcon } from "lucide-react";
 import { contactInfo } from "@/content/contact";
 
 function Row({ icon: Icon, label, children }: { icon: LucideIcon; label: string; children: ReactNode }) {
@@ -20,7 +20,7 @@ const linkClass = "font-medium transition-colors duration-200 hover:text-aqua";
 
 /** Every way to reach the team, on a navy card. */
 export function ContactDetails() {
-  const { email, phone, whatsapp, address, mapUrl, hours } = contactInfo;
+  const { email, address, mapUrl, hours } = contactInfo;
 
   return (
     <div className="relative isolate overflow-hidden rounded-panel bg-navy p-8 text-white/70 shadow-float sm:p-10">
@@ -31,14 +31,6 @@ export function ContactDetails() {
       <ul className="mt-8">
         <Row icon={Mail} label="Email">
           <a href={`mailto:${email}`} className={linkClass}>{email}</a>
-        </Row>
-        <Row icon={Phone} label="Call us">
-          <a href={phone.href} className={linkClass}>{phone.label}</a>
-        </Row>
-        <Row icon={MessageCircle} label="WhatsApp">
-          <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className={linkClass}>
-            {whatsapp.label}
-          </a>
         </Row>
         <Row icon={MapPin} label="Visit us">
           <address className="not-italic">
