@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Headphones, Mail, MapPin } from "lucide-react";
+import { ArrowRight, Mail, MapPin } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 
 export function UnderConstruction() {
@@ -68,19 +68,12 @@ export function UnderConstruction() {
 
       <footer>
         <div className="bg-white">
-          <div className="mx-auto grid min-h-[122px] max-w-[1280px] grid-cols-1 items-center gap-6 px-6 py-6 sm:grid-cols-2 lg:grid-cols-[1.25fr_1fr_1fr_1.15fr_0.8fr] sm:px-10">
+          <div className="mx-auto grid min-h-[122px] max-w-[1280px] grid-cols-1 items-center gap-6 px-6 py-6 sm:grid-cols-2 lg:grid-cols-[1.25fr_1fr_1.15fr_0.8fr] sm:px-10">
             <div className="hidden lg:block">
               <Logo className="w-36" />
               <p className="mt-1 font-display text-sm italic text-blue">
                 Simplify Payments, Amplify Business
               </p>
-            </div>
-            <div className="hidden items-center gap-3 border-l border-line pl-6 sm:flex">
-              <Headphones className="size-7 shrink-0 text-navy" aria-hidden="true" />
-              <div>
-                <p className="text-sm text-navy/70">Support</p>
-                <p className="font-semibold text-navy">+251 11 123 4567</p>
-              </div>
             </div>
             <div className="hidden items-center gap-3 border-l border-line pl-6 sm:flex">
               <Mail className="size-7 shrink-0 text-navy" aria-hidden="true" />
